@@ -1,0 +1,10 @@
+# 本地与临时产物
+node_modules/
+tests/node_modules/
+tests/screenshots/
+tests/e2e-report.json
+smoke-*.png
+.tmp-*/
+*.log
+.DS_Store
+Thumbs.db
